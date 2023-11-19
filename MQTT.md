@@ -1,4 +1,4 @@
-to receive data from our boat, we use the MQTT protocol to send data. we use [hiveMQ](https://www.hivemq.com/) as the broker. This page will explain the workings on the Dashboard side
+To receive data from our boat, we use the MQTT protocol to send data. we use [hiveMQ](https://www.hivemq.com/) as the broker. This page will explain the workings on the Dashboard side.
 
 ## Topics
 the following topics along with their use are defined below:
